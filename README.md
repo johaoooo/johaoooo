@@ -1,4 +1,8 @@
-# Hi there, I'm Johao! 👋 
+<p align="center">
+  <img src="https://github.com/johaoooo.png" width="140" height="140" style="border-radius: 50%; border: 3px solid #00F0FF; box-shadow: 0 0 15px rgba(0, 240, 255, 0.4);" alt="Johao Profile Avatar" />
+</p>
+
+<h1 align="center">Hi there, I'm Johao! 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&height=50&lines=Software+Engineer;DevSecOps+%26+Cybersecurity+Enthusiast;Security+by+Design+Practitioner" alt="Typing SVG" />
