@@ -1,64 +1,38 @@
-<p align="center">
-  <img src="https://github.com/johaoooo.png" width="120" height="120" style="border-radius: 50%;" alt="Johao" />
+<a href="https://johaodev.vercel.app"><img src="images/banniere.svg" width="100%" alt="Joseph Dehazounde, développeur full stack et analyste cybersécurité à Porto-Novo, Bénin. Je construis des sites web, puis j'essaie de les casser."></a>
+
+Je conçois des sites et des applications pour des entreprises du Bénin et d'ailleurs : boutiques, billetterie, gestion. Et je teste leur sécurité avant que quelqu'un d'autre ne le fasse.
+
+<p>
+<a href="https://johaodev.vercel.app"><img src="images/lien-portfolio.svg" height="44" alt="Voir mon portfolio"></a>
+<a href="https://linkedin.com/in/dehazounde-joseph"><img src="images/lien-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:josephdehazounde@gmail.com"><img src="images/lien-email.svg" height="44" alt="M'écrire par e-mail"></a>
 </p>
 
-<h1 align="center">Johao</h1>
-<p align="center"><b>Software Engineer & Security Practitioner</b></p>
-<p align="center">Specialized in Backend Architecture, DevSecOps, and Security by Design.</p>
+## Sites en ligne
 
-<p align="center">
-  <a href="https://linkedin.com/in/johao"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:security@johao.dev"><img src="https://img.shields.io/badge/Email-181717?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/johaoooo"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+Le code de ces projets est privé. Clique sur une carte pour ouvrir le site.
+
+<p>
+<a href="https://big-events.vercel.app"><img src="images/bigevents.svg" width="400" alt="BigEvents : billetterie, concours et lives au Bénin"></a>
+<a href="https://afishop-y9ww.vercel.app"><img src="images/afi.svg" width="400" alt="Maison Afi Collection : boutique artisanale en ligne"></a>
+<a href="https://avs-congo.vercel.app"><img src="images/avs.svg" width="400" alt="Agro Véto Services : clinique vétérinaire à Pointe-Noire, au Congo"></a>
+<a href="https://wappe-food.vercel.app"><img src="images/wappe.svg" width="400" alt="Wappé Food : commande et livraison de repas"></a>
+<a href="https://saveurs-dagojies.vercel.app"><img src="images/saveurs.svg" width="400" alt="Saveurs d'Agojiés : restaurant et ferme à Porto-Novo"></a>
+<a href="https://school-manager-nu.vercel.app"><img src="images/school.svg" width="400" alt="SchoolManager : gestion scolaire et bibliothèque numérique"></a>
 </p>
 
----
+## Avec quoi je travaille
 
-### About
+| Construire | Sécuriser | Mettre en ligne |
+| :-- | :-- | :-- |
+| React, Next.js, TypeScript | OWASP Top 10 | Linux, Bash |
+| Django REST, Python, Node.js | Burp Suite, Nmap, SQLMap | Docker, Git |
+| PostgreSQL, MySQL, Tailwind CSS | Kali Linux, Wireshark | Vercel, Render |
 
-I am a Software Engineer focused on building robust, scalable applications with security integrated from the architecture phase onward. My engineering process strictly enforces **Security by Design** principles, OWASP guidelines, and automated DevSecOps pipelines.
+## Parcours
 
----
+- **Depuis 2026** : stage en cybersécurité et développement web, Maison Afi Collection
+- **Mars 2026** : audit de sécurité web pour XoboEvent, selon l'OWASP Top 10
+- **Depuis 2023** : formateur en informatique et développement web, en freelance
 
-### Core Principles
-
-* **Defense in Depth**: Layered security controls across network boundaries, API gateways, application logic, and storage.
-* **Least Privilege Access**: Strict Role-Based Access Control (RBAC) and granular API token permissions.
-* **Input Mediation**: Input validation and output sanitization across all boundaries to prevent injection vulnerabilities (SQLi, XSS, Command Injection).
-* **Automated DevSecOps**: CI/CD integration of SAST (CodeQL), dependency vulnerability audits, and secret scanning (Gitleaks).
-
----
-
-### Technical Expertise
-
-* **Languages & Frameworks**: Python, Django, JavaScript, TypeScript, React, Go
-* **Infrastructure & DevSecOps**: Docker, GitHub Actions, Linux, PostgreSQL, Dependabot
-* **Security & Analysis**: CodeQL, Gitleaks, OWASP ZAP, Burp Suite, STRIDE Threat Modeling
-
----
-
-### Key Projects
-
-#### [CNIB Backend](https://github.com/johaoooo/cnib-backend)
-*Python / Django*
-* Implemented OAuth2 / JWT authentication with asymmetric signing and short TTLs.
-* Integrated automated CodeQL SAST scanning and Gitleaks secret detection in CI/CD.
-* Strict schema validation and structured audit logging.
-
-#### [AgroTrust](https://github.com/johaoooo/agrotrust)
-*React / TypeScript / Vite*
-* Enforced Content Security Policy (CSP) headers and XSS prevention mechanisms.
-* Integrated automated dependency vulnerability audits via Dependabot.
-
-#### [PassGuard](https://github.com/johaoooo/passguard)
-*Cryptography / Core Security*
-* Zero-Knowledge architecture using Argon2id password hashing and AES-256-GCM authenticated encryption.
-
----
-
-### Vulnerability Disclosure
-
-If you discover a security vulnerability in any repository, please report it responsibly:
-* **Private Vulnerability Reporting**: Submit directly via the Security tab on the repository.
-* **Email**: `security@johao.dev`
-* **Security Policy**: Refer to [SECURITY.md](https://github.com/johaoooo/.github/blob/main/SECURITY.md) for complete disclosure terms.
+Tu as un projet, ou un site à faire vérifier ? [Écris-moi](mailto:josephdehazounde@gmail.com).
